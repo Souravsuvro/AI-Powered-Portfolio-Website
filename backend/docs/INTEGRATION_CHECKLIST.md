@@ -16,6 +16,9 @@
 
 ## Code already in this repo
 
+Contact (`src/components/Contact.tsx`) calls `createInquiry` before EmailJS. Done 27 November 2026.
+
+
 | File | Role |
 |------|------|
 | `src/lib/storage.ts` | Dual-write storage |
@@ -33,7 +36,7 @@ npm install
 npm run dev
 ```
 
-**my-personal-blog was left completely unchanged.**
+**my-personal-blog** now uses the same `createInquiry` helper (copied 27 November 2026). Do not overwrite `src/lib` from an older blog snapshot.
 
 ## Verify
 

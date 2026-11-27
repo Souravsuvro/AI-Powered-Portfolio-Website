@@ -69,3 +69,10 @@ cp -r public/images public/videos path/to/AI-Powered-Portfolio-Website/public/
 ## License
 
 ISC — portfolio code for Sourav Sarker.
+
+## Planning
+
+- [docs/PLANNING.md](docs/PLANNING.md)
+- [docs/WORK-TO-DO.md](docs/WORK-TO-DO.md)
+
+Brain Games and the template catalog match `my-personal-blog` as of 27 November 2026. Contact uses the dual-write in `src/lib/storage.ts`.
