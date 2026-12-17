@@ -45,7 +45,7 @@
     "prettier": "^3.2.5",
     "tailwindcss": "^3.4.3",
     "typescript": "^5.4.2",
-    "vite": "^5.2.8"
+    "vite": "^8.4.4"
   },
   "description": "AI-powered portfolio website with dual-write backend (localStorage + optional Supabase).",
   "license": "ISC"
